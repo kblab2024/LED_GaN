@@ -1,0 +1,389 @@
+===== Page 1 / 5 =====
+Journal of the Korean Physical Society, Vol. 55, No. 3, September 2009, pp. 1267∼1271
+Modification of the Light Extraction Efficiency in
+Micro-cavity Vertical InGaN Light-emitting Diode Structures
+Han-Youl Ryu∗
+Department of Physics, Inha University, Incheon 402-751
+(Received 25 August 2008)
+The light extraction characteristics in micro-cavity InGaN light-emitting diode (LED) struc-
+tures with a vertical injection geometry are investigated using a three-dimensional finite-difference
+time-domain (FDTD) simulation. The micro-cavity vertical LED structures consist of sub-micron-
+thick GaN/InGaN heterostructures placed on a high-reflectance metal reflector. The simulation
+results show that the light extraction efficiency has a strong dependence on the posiwion of the
+quantum-well (QW) relative to the bottom mirror and on the thickness of the micro-cavity LED.
+The extraction efficiency of optimally designed micro-cavity vertical LED structures is found to be
+enhanced by more than 8 times compared with that of conventional planar InGaN LED structures.
+PACS numbers: 42.25.-p, 42.60.Da, 78.55.Cr
+Keywords: GaN LED, FDTD, Micro-cavity
+I. INTRODUCTION
+Over the past few years, the performance of GaN-
+based light-emitting diodes (LEDs) has been improved
+considerably. Now, the applications of GaN LEDs are
+expanding toward light sources in display backlight units
+and general lighting, which require high-power and high-
+efficiency operation. For such applications, high inter-
+nal and extraction efficiency, low operation voltage, and
+thermal management have been big issues in LED de-
+velopments. The recently demonstrated thin-film verti-
+cal LED structure is expected to be a powerful solution
+to overcome the limitation of current LED structures
+[1–5]. High-performance characteristics with maximum
+wall-plug efficiency of greater than 50% and luminous
+efficiency of greater than 100 lm/W have recently been
+demonstrated from the vertical LED structure [1].
+The conventional planar LED structure and the ver-
+tical LED structure are schematically drawn and com-
+pared in Fig. 1. In the conventional LED chip shown in
+Fig. 1(a), the light emitted from the InGaN quantum-
+wells (QWs) is mostly captured in the n-GaN layer or the
+sapphire substrate due to total internal reflection, which
+limits the light extraction efficiency of the LED to only a
+few percent. In order to increase the extraction efficiency,
+several technologies have been developed, such as surface
+roughening [6], photonic crystal structures [7–9], and uti-
+lization of surface plasmon resonance [10]. In addition to
+the low extraction efficiency, nonuniform current spread-
+ing due to the planar contact configuration and poor
+∗E-mail: hanryu@inha.ac.kr; Fax: +82-32-872-7562
+heat dissipation limit high-power and high-efficiency op-
+eration of the planar LED structures. The vertical LED
+shown in Fig. 1(b) can be realized by bonding the LED
+chip on a metal substrate with high thermal conductivity
+and subsequently removing the sapphire substrate by us-
+ing a laser life-offtechnique. A highly reflective p-contact
+has been applied on the p-side of the LED chip before
+wafer bonding. In this LED structure, current is injected
+vertically between the top and the bottom contact. This
+vertical LED is expected to show a high extraction effi-
+ciency due to the high reflectance mirror combined with
+the textured surface [1]. In addition, the vertical LED
+chip exhibits low thermal resistance and low operation
+voltage. These characteristics increase the maximum op-
+eration power, efficiency, and lifetime, and make the ver-
+tical LED structure suitable for general lighting applica-
+tions.
+Micro-cavity structures can be easily incorporated to
+the vertical LED chip. Recently, submicron-thick InGaN
+micro-cavity LED structures have been realized based on
+the vertical LED configuration [11–13]. Although con-
+trolling the micro-cavity LED thickness on a sub-micron
+scale is a significant technological challenge, clear micro-
+cavity effects, such as enhanced light extraction and far-
+field modification, have been demonstrated [11–14]. For
+the optimal design of micro-cavity LED structures, re-
+liable device simulation should be performed.
+Finite-
+difference time-domain (FDTD) methods have been suc-
+cessfully applied to the simulation of the light extraction
+properties of wavelength-scale photonic structures [15–
+19]. In this paper, light extraction efficiency of micro-
+cavity vertical LED structures is studied based on the
+three-dimensional (3-D) FDTD method. We investigate
+-1267-
+
+===== Page 2 / 5 =====
+-1268-
+Journal of the Korean Physical Society, Vol. 55, No. 3, September 2009
+Fig. 1. (Color online) Schematic diagram of GaN-based
+light-emitting diode (LED) structures: (a) conventional pla-
+nar LED structure and (b) vertical LED structure. The thick-
+ness of the n-GaN/MQW/p-GaN layers in the planar LED is
+typically ∼5 µm while that in the vertical LED can be re-
+duced to <1 µm.
+the dependences of the extraction efficiency on micro-
+cavity structural parameters such as cavity thickness and
+QW position.
+In particular, the optimal micro-cavity
+vertical LED design is discussed by comparing its light
+extraction efficiency with that of conventional planar
+LED structures.
+II. SIMULATION
+The 3-D FDTD method based on the Yees algorithm
+with the perfectly-matched layer (PML) boundary condi-
+tion has been employed in this study. Two-types of GaN-
+based LED structures are considered, a conventional pla-
+nar LED and a micro-cavity vertical LED. The planar
+LED structure is composed of a sapphire substrate, an
+n-GaN layer, InGaN MQW layers, and a p-GaN layer.
+There is a PML below the sapphire substrate. For sim-
+plicity, a transparent electrode layer such as indium tin
+oxide (ITO), which is typically placed on top of the p-
+GaN layer, has not been employed in this simulation.
+The refractive indices of the GaN layers and the InGaN
+MQW layers are set to 2.52 and 2.58, respectively. Top
+surface of the LED chip is exposed to air. The thickness
+of the InGaN MQW layers is fixed at 100 nm. The thick-
+ness of the GaN layers is varied from 3000 nm to 5000
+nm for the n-GaN and from 100 nm to 300 nm for the
+p-GaN.
+The micro-cavity vertical LED structures are basi-
+cally composed of n-GaN/InGaN MQW/p-GaN layers
+on a high reflectance mirror. The bottom reflector is as-
+sumed to be a perfect mirror with 100% reflectance. In
+the micro-cavity LED structures, the total thickness of
+LED layers and the position of the QW layers from the
+high-reflectance mirror are important factors that mod-
+ify the light-emitting characteristics such as extraction
+efficiency and far-field distribution. Here, the thicknesses
+of the n-GaN and the p-GaN layers have been controlled
+to vary total LED thickness from 200 nm to 1000 nm
+and the QW layer position from 50 nm to 550 nm, re-
+spectively.
+In the FDTD simulation, a single dipole source polar-
+ized in the in-plane direction is positioned at the center
+of the InGaN MQW layers. The center wavelength and
+the full width at half maximum of emitted light are set
+to be 400 nm and 15 nm, respectively. Due to the limi-
+tation on computational memory, the x, y dimensions of
+the simulation domain have been taken to be 12 λ × 12
+λ, where λ is wavelength of light in free space. The z di-
+mension of the simulation domain is 20 λ for the planar
+LED and 10 λ for the vertical LED, which is sufficiently
+large to contain all device layers for both LED structures.
+The space resolution in the computational domain was
+set at ∼15 nm, which gives reasonably good accuracy in
+the extraction efficiency calculation.
+The extraction efficiency is defined as the fraction of
+power emitted from the LED surface to the total emit-
+ted power. This efficiency is obtained as the ratio of the
+Poynting vectors integrated over the extraction surfaces
+to the total integrated Poynting vectors.
+The bound-
+ary for separating out-of-plane radiation from in-plane
+guided modes is positioned at approximately 0.5 λ (200
+nm) from the surface of the LED chip [16]. The extracted
+radiation power can be calculated in this perfect-mirror
+configuration as shown in Fig. 2. On the contrary, the
+total radiation power does not depend on the lateral di-
+mension, so PMLs have been placed, instead of side per-
+fect mirrors, in the computational domain for the total
+radiation power calculation. Then, the total radiation
+power is determined by integrating Poynting vectors over
+all computational boundaries in front of the PMLs. In
+this work, the absorption of light at the GaN/InGaN lay-
+ers and at the bottom metal reflector has not been taken
+into consideration.
+III. RESULTS AND DISCUSSION
+In Fig.
+2, extraction efficiency for the planar LED
+structure in Fig. 1(a) is plotted as a function of the n-
+GaN thickness from 3000 nm to 5000 nm. The results are
+
+===== Page 3 / 5 =====
+Modification of the Light Extraction Efficiency in Micro-cavity Vertical· · · – Han-Youl Ryu
+-1269-
+Fig. 2. Extraction efficiency for the planar LED structure
+is plotted as a function of the n-GaN thickness from 3000 nm
+to 5000 nm for three values of the p-GaN thickness, 100 nm,
+200 nm, and 300 nm.
+shown for three values of the p-GaN thickness, 100 nm,
+200 nm, and 300 nm. Little dependence of the extraction
+efficiency on the p-GaN and the n-GaN layer thickness is
+observed. The extraction efficiency is around 4.9∼5% for
+all values of the p-GaN and the n-GaN thickness. The
+extraction efficiency of a reference structure without a
+sapphire substrate was calculated to be ∼4.5%, which
+agrees well with the theoretical extraction efficiency of
+1/4n2, where n is the refractive index of the GaN/InGaN
+materials. Therefore, the relative enhancement of extrac-
+tion efficiency in the planar LED structure is only ∼10%.
+This enhancement is attributed to the reflection from the
+n-GaN/sapphire interface. The nearly independent be-
+haviors of the extraction efficiency with respect to the
+thickness of the GaN layers imply that negligible cavity
+effects exist in the conventional planar LED structures.
+Next, the extraction efficiency for the micro-cavity ver-
+tical LED structure is calculated. In Fig. 3(a), the ex-
+traction efficiency is plotted as a function of the center
+position of the InGaN MQW layers for a micro-cavity
+thickness of 500 nm.
+The plotted data are smoothly
+connected. One can see a clear dependence of the light
+extraction characteristics on the position of QWs. Ex-
+traction efficiency periodically changes with large ampli-
+tude as the QW position is varied from 50 nm to 550 nm
+relative to the surface of the perfect mirror. This result
+clearly shows strong cavity effects in the micro-cavity
+vertical LED structure.
+Large extraction efficiency of
+∼25% has been obtained when the QW is position at
+200 nm, 275 nm, and 350 nm above the bottom mirror.
+In this case, the extraction efficiency is enhanced by ∼5
+times relative to that of the planar LED structure. On
+the contrary, when the QW position is 75 nm, the extrac-
+tion efficiency is ∼0.2%, which is >20 times lower than
+that of the planar structure. The periodic behaviors of
+the extraction efficiency result from the interference of
+upward emitted light and downward reflected light [20].
+In the normal direction, constructive interference is ex-
+Fig. 3. Extraction efficiency for the vertical micro-cavity
+LED structure: (a) extraction efficiency versus center posi-
+tion of InGaN MQW layers when the micro-cavity thickness is
+500 nm, and (b) extraction efficiency versus cavity thickness
+when MQW is positioned 200 nm above the bottom mirror.
+pected when the optical path length difference, d corre-
+sponds to (2m - 1)λ/4n, where m is a positive integer and
+n is the refractive index of the GaN/InGaN materials.
+Here, d is the QW position from the bottom reflector.
+That is, the QW position for the maximum extraction
+efficiency in Fig. 3(a) agrees well with d for constructive
+interference. The periodicity of the extraction efficiency
+variation is ∼75 nm, which corresponds to ∼λ/2n.
+In order to see the cavity resonance effect, we also
+calculated the extraction efficiency with varying micro-
+cavity thickness. In Fig. 3(b), the extraction efficiency is
+plotted as a function of cavity thickness for a QW posi-
+tion of 200 nm where the maximum extraction efficiency
+was obtained in Fig. 3(a). The 200-nm distance from the
+bottom reflector to the QW layers is a reasonable choice
+in real LED fabrication, considering that QWs might be
+damaged during the wafer bonding process when the p-
+GaN layer is too thin and that the operation voltage
+increases when the p-GaN is too thick. Periodic mod-
+ulation of the extraction efficiency with varying cavity
+thickness is observed again. The periodic modulation is
+due to the interference of multiple reflection in the Fabry-
+
+===== Page 4 / 5 =====
+-1270-
+Journal of the Korean Physical Society, Vol. 55, No. 3, September 2009
+Fig. 4. (Color online) Two-dimensional plot of the extrac-
+tion efficiency as a function of cavity thickness and QW posi-
+tion. A color scale bar representing the extraction efficiency
+is shown below the plot.
+Perot cavity structure. The periodicity corresponds to
+the free spectral range of λ/2n.
+A very large extrac-
+tion efficiency of greater than 40% is achieved when the
+cavity thickness is 275 nm, which is more than 8 times
+larger than the extraction efficiency of planar LED struc-
+tures.
+The modulation depth, which is the difference
+between the maximum and the minimum extraction effi-
+ciencies during one period, decreases as the cavity thick-
+ness increases. At short cavity thickness, only a small
+number of the Fabry-Perot modes are extracted, and a
+large extraction results whenever new cavity modes are
+created inside the micro-cavity as the cavity thickness
+is increased. When the micro-cavity thickness is larger
+than 900 nm, the extraction efficiency does not change
+significantly with cavity length and is around 20%. In
+relatively large cavities, many Fabry-Perot modes exist
+and are averaged to result in an extraction efficiency that
+is nearly uniform in the cavity length.
+The above simulation results for micro-cavity verti-
+cal LED structures have shown that the extraction ef-
+ficiency strongly depends on the QW position and the
+cavity thickness.
+In Fig.
+4, the extraction efficiency
+is represented in two-dimension space with the x axis
+being cavith thickness and the y axis QW position. A
+color scale bar representing the extraction efficiency is
+shown below the plot. A periodic change in the extra-
+tion efficiency with both the QW position and the cav-
+ity thickness is again observed.
+In optimally-designed
+micro-cavity LED structures, the extraction efficiency
+can be greater than 30%, which is more than 6 times
+higher than the extraction efficiency of conventional pla-
+nar LED structures. Note that the QW position and the
+cavity thickness should be controlled within a 10-nm ac-
+curacy in order to operate at the maximum extraction ef-
+ficiency considering that the distance difference between
+the maximum and the minimum extraction efficiency is
+only about 40 nm. The QW position from the reflector
+should be precisely controlled within a few nanometers
+during epitaxial growth steps. On the contrary, accurate
+control of the micro-cavity thickness is not so easy in
+current fabrication technology. For relatively long cavity
+length of >900 nm, the control of cavity thickness is not
+so critical in obtaining a high extraction efficiency be-
+cause the extraction efficiency does not strongly depend
+on the cavity length. In the long micro-cavity region, the
+extraction efficiency can be greater than 20% at optimum
+QW position, which is still more than 4 times higher than
+that of the conventional planar LED structures.
+Sur-
+face modification of a micro-cavity LED, such as surface
+roughening or photonic crystal patterning, could enhance
+the extraction efficiency even more.
+IV. CONCLUSION
+Modification of the light extraction efficiency in micro-
+cavity InGaN vertical LED structures emitting around
+400-nm wavelength was investigated based on a three-
+dimensional finite-difference time-domain (FDTD) sim-
+ulation. Strong dependences of the extraction efficiency
+on the micro-cavity thickness and the quantum-well posi-
+tion relative to the bottom perfect mirror were observed
+with a maximum extraction efficiency of greater than
+40%, which is more than 8 times higher than the extrac-
+tion efficiency of planar conventional LED structures.
+The periodic modulation of the extraction efficiency with
+the micro-cavity parameters were explained by using the
+interference effect and the Fabry-Perot cavity effect. The
+extraction efficiency of the investigated micro-cavity ver-
+tical LED structures may be enhanced even more by em-
+ploying surface modification techniques such as surface
+roughening or photonic crystal patterning.
+ACKNOWLEDGMENTS
+This work was supported by the Korea Science and
+Engineering Foundation (KOSEF) grant funded by the
+Korea government (Quantum Photonic Science Research
+Center).
+REFERENCES
+[1] U. Zehnder, B. Hahn, J. Baur, M. Peter, S. Bader, H.
+J. Lugauer and A. Weimar, Proc. SPIE 6797, 67970E
+(2007).
+
+===== Page 5 / 5 =====
+Modification of the Light Extraction Efficiency in Micro-cavity Vertical· · · – Han-Youl Ryu
+-1271-
+[2] S. Bierhuizen, M. Krames, G. Harbers and G. Weijers,
+Proc. SPIE 6669, 66690B (2007).
+[3] O. B. Shchekin, J. E. Epler, T. A. Trottier, T. Margalith,
+D. A. Steigerwald, M. O. Holcomb, P. S. Martin and M.
+R. Krames, Appl. Phys. Lett. 89, 071109 (2006).
+[4] H. Kim, K. K. Kim, K. K. Choi, H. Kim, J. O. Song, J.
+Cho, K. H. Baik, C. Sone and Y. Park, Appl. Phys. Lett.
+91, 023510 (2007).
+[5] T. Doan, C. Tran, C. Chu, C. Chen, W. H. Liu, J. Chu,
+K. Yen, H. Chen and F. Fan, Proc. SPIE 6669, 666903
+(2007).
+[6] T. Fujii, Y. Gao, R. Sharma, E. L. Hu, S. P. DenBaars
+and S. Nakamura, Appl. Phys. Lett. 84, 855 (2004).
+[7] H. Y. Ryu, Y. H. Lee, R. L. Sellin and D. Bimberg, Appl.
+Phys. Lett. 79, 3573 (2001).
+[8] T. N. Oder, K. H. Kim, J. Y. Lin and H. X. Jiang, Appl.
+Phys. Lett. 84, 466 (2004).
+[9] A. David, T. Fujii, R. Sharma, K. McGroddy, S. Naka-
+mura, S. P. DenBaars, E. L. Hu, C. Weisbuch and H.
+Benisty, Appl. Phys. Lett. 88, 061124 (2006).
+[10] K. Okamoto, I. Niki, A. Shvartser, Y. Narukawa, T.
+Mukai and A. Scherer, Nature Mater. 3, 601 (2004).
+[11] T. Fujii, A. David, C. Schwach, P. M. Pattison, R.
+Sharma, K. Fujito, T. Margalith, S. P. DenBaars, C.
+Weisbuch and S. Nakamura, Jpn. J. Appl. Phys. 43, L411
+(2004).
+[12] Y. S. Choi, M. Iza, E. Matioli, G. Koblmuller, J. S.
+Speck, C. Weisbuch and E. L. Hu, Appl. Phys. Lett.
+91, 061120 (2007).
+[13] P. M. Pattison, A. David, P. Sharma, C. Weisbuch,
+S. DenBaars and S. Nakamura, Appl. Phys. Lett. 90,
+031111 (2007).
+[14] Y. C. Shen, J. J. Wierer, M. R. Krames, M. J. Ludowise,
+M. S. Misra, F. Ahmed, A. Y. Kim, G. O. Mueller, J.
+C. Bhat, S. A. Stockman and P. S. Martin, Appl. Phys.
+Lett. 82, 2221 (2003).
+[15] S. Fan, P. R. Villeneuve, J. D. Joannopoulos and E. F.
+Schubert, Phys. Rev. Lett. 78, 3294 (1997).
+[16] H. Y. Ryu, J. K. Hwang, Y. J. Lee and Y. H. Lee, IEEE
+J. Selected Topics in Quantum Electron. 8, 231 (2002).
+[17] D. H. Long, I. K. Hwang and S. W. Ryu, J. Korean Phys.
+Soc 51, 1400 (2007).
+[18] S. K. Kim, H. K. Cho, J. Jang, J. S. Lee and Y. H. Lee,
+J. Korean Phys. Soc. 52, 1026 (2007).
+[19] Y. J. Lee, S. H. Kim, G. H. Kim and Y. H. Lee, Opt.
+Express 13, 5865 (2005).
+[20] H. Benisty, H. De Neve and C. Weisbuch, IEEE J. Quan-
+tum Electron. 34, 1612 (1998).
