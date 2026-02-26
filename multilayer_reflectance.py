@@ -82,7 +82,7 @@ def RB_multilayer(n_list, d_list, polarization, k0, kp, target_layer):
 
 
 def main():
-    n_list = [1.0, 1.5, 1.0]
+    n_list = [1.0, 1.5, 0.1+10.0j]  # refractive indices (最後一層是 substrate)
     d_list = [0.0, 500e-9]  # thicknesses (最後一層無厚度)
 
     wl_min, wl_max, points = 400e-9, 1000e-9, 500
@@ -91,30 +91,25 @@ def main():
     theta = 30.0  # normal incidence
     kp = n_list[0] * k0 * np.sin(theta)
 
-    R_RF = np.empty(points, dtype=float)
-    R_RB = np.empty(points, dtype=float)
-    RF = np.empty(points, dtype=float)
-    RB = np.empty(points, dtype=float)
-
+    r_RF = np.empty(points, dtype=complex)
     for i in range(points):
         # RF: 從頂層往下
-        R_RF[i] = np.abs(RF_multilayer(n_list, d_list, "TE", k0[i], kp[i], target_layer=0))**2
-        R_RB[i] = np.abs(RB_multilayer(n_list, d_list, "TM", k0[i], kp[i], target_layer=2))**2
-        e1, e2, e3 = n_list[0]**2, n_list[1]**2, n_list[2]**2
-        q1 = -np.sqrt(kp[i]**2 - e1*k0[i]**2 + 0j) / k0[i]
-        q2 = -np.sqrt(kp[i]**2 - e2*k0[i]**2 + 0j) / k0[i]
-        q3 = -np.sqrt(kp[i]**2 - e3*k0[i]**2 + 0j) / k0[i]
-        RB[i] = np.abs(r_te(q2, q1))**2                       # n2|n1 (at z=0)
-        RF[i] = np.abs(r_te(q2, q3) * np.exp(-2*q2*k0[i]*d_list[1]))**2  # n2|n3 folded back to z=0
+        r_RF[i] = RF_multilayer(n_list, d_list, "TE", k0[i], kp[i], target_layer=0)
 
-    plt.figure(figsize=(9,5))
-    plt.plot(wl*1e9, R_RF, label="RF from top")
-    plt.plot(wl*1e9, R_RB, label="RB from bottom")
-    plt.xlabel("Wavelength (nm)")
-    plt.ylabel("Reflectance")
-    plt.title("multi-layer reflectance")
-    plt.grid(True)
-    plt.legend()
+    fig, axs = plt.subplots(2, 1, figsize=(9,8), sharex=True)
+    axs[0].plot(wl*1e9, np.abs(r_RF), label="|r| (magnitude)")
+    axs[0].set_ylabel("|r|")
+    axs[0].set_title("Reflection coefficient magnitude")
+    axs[0].grid(True)
+    axs[0].legend()
+
+    axs[1].plot(wl*1e9, np.angle(r_RF), label="arg(r) (phase)")
+    axs[1].set_xlabel("Wavelength (nm)")
+    axs[1].set_ylabel("Phase (rad)")
+    axs[1].set_title("Reflection coefficient phase")
+    axs[1].grid(True)
+    axs[1].legend()
+
     plt.tight_layout()
     plt.show()
 
